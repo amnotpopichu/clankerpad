@@ -1,7 +1,7 @@
 ---
-title: "Clankerpad"
+title: "Penguinpad"
 author: "Leo Hsia"
-description: "Clankerpad is a bluetooth macropad based on a XIAO nRF52840. It will contain 8 Glorious Panda switches with a EC11 rotary encoder. The keycaps will be taken from a set of GMK Samarais, with a custom PCB and a 3d printed case."
+description: "Penguinpad is a bluetooth macropad based on a XIAO nRF52840. It will contain 8 Glorious Panda switches with a EC11 rotary encoder. The keycaps will be taken from a set of GMK Samarais, with a custom PCB and a 3d printed case."
 ---
 # June 3rd: Firmware
 This took me about an hour, but because I don't want to get more deflated than I already am, and Claude did half the work after i got tired after writing self reflections for every single class. Anyways it works with ZMK studio, so fun! I have two layers, aka two pcb layouts i can use so im prety happy. yay claude!!
