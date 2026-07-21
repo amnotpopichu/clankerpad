@@ -1,0 +1,12 @@
+; DO NOT EDIT (unless you know what you are doing)
+;
+; This subdirectory is a git "subrepo", and this file is maintained by the
+; git-subrepo command. See https://github.com/ingydotnet/git-subrepo#readme
+;
+[subrepo]
+	remote = https://github.com/amnotpopichu/clankerpad-zmk-config
+	branch = main
+	commit = 60c4fc7f8b5ae38542468ac19e128989d1577ba3
+	parent = 424a0d41df0f6b0b8dfa28dbfef7720c40f085cd
+	method = merge
+	cmdver = 0.4.9
